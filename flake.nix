@@ -1,7 +1,7 @@
 {
   description = "Portail — backend Rust axum + frontend React Vite, NixOS module (backend service only — nginx/OpenLDAP provisioned by the host)";
 
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
   outputs =
     { self, nixpkgs }:

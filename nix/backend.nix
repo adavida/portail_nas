@@ -10,6 +10,7 @@ pkgs.rustPlatform.buildRustPackage {
   buildInputs = [
     pkgs.acl
     pkgs.openssl
+    pkgs.sqlite
   ];
   # Integration tests = test LDAP (3891) — outside the nix sandbox.
   doCheck = false;
